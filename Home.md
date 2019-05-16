@@ -1,3 +1,8 @@
 Welcome to the liuzozo.github.io wiki!
-![logo](https://github.com/liuZOZO/liuzozo.github.io/wiki/logo.png)
-<img src="https://github.com/liuZOZO/liuzozo.github.io/wiki/logo.png" style="width: 50px; height:  50px;"/>
+ 
+<div style="display:flex; flex-direction:row;">
+  <div style="flex-basis:80px">
+            <img src="https://github.com/liuZOZO/liuzozo.github.io/wiki/logo.png" style="width: 50px; height:  50px; "/>
+  </div>  
+ <div>fdfdd</div>
+</div>
